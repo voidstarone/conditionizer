@@ -1,6 +1,6 @@
 # conditionizer
 
-A Kotlin Multiplatform library for parsing and evaluating boolean condition expressions against typed objects.
+A Kotlin Multiplatform library for parsing and evaluating boolean condition expressions against typed objects. I developed this for custom filtering; I want a standard syntax so I can validate it on the client side, send that up to the server, and use the same exact module to actually run it. Hence KMP
 
 ## What it does
 
