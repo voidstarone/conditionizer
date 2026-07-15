@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 data class ComparisonNode(val op: ComparisonOp, val left: ASTNode, val right: ASTNode) : ASTNode() {
     override fun toJson(): Any {

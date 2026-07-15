@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

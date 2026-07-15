@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 data class BooleanNode(val booleanValue: Boolean) : LiteralNode() {
     override val rawValue: Any = booleanValue

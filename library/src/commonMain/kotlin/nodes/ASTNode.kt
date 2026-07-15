@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 // AST = Abstract Syntax Tree
 sealed class ASTNode {

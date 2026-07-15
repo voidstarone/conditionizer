@@ -1,10 +1,10 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
-import com.example.newspaper.conditionizer.mocks.Category
-import com.example.newspaper.conditionizer.mocks.Guid
-import com.example.newspaper.conditionizer.mocks.Product
-import com.example.newspaper.conditionizer.mocks.UtcDate
-import com.example.newspaper.conditionizer.mocks.Vendor
+import com.voidstar.newspaper.conditionizer.mocks.Category
+import com.voidstar.newspaper.conditionizer.mocks.Guid
+import com.voidstar.newspaper.conditionizer.mocks.Product
+import com.voidstar.newspaper.conditionizer.mocks.UtcDate
+import com.voidstar.newspaper.conditionizer.mocks.Vendor
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue

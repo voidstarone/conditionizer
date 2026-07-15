@@ -14,5 +14,5 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "conditionizer"
-include(":library")
-include(":library:mocks")
+include(":conditionizer")
+project(":conditionizer").projectDir = file("library")

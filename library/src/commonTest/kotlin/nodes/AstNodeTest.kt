@@ -1,7 +1,7 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
-import com.example.newspaper.conditionizer.LexerImpl
-import com.example.newspaper.conditionizer.ParserImpl
+import com.voidstar.newspaper.conditionizer.LexerImpl
+import com.voidstar.newspaper.conditionizer.ParserImpl
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith

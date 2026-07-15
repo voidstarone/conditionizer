@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
 data class Token(
     val type: TokenType,

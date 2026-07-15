@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 data object NullNode : LiteralNode() {
     override val rawValue: Any? = null

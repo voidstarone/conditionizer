@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 import kotlin.text.iterator
 

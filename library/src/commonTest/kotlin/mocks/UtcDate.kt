@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.mocks
+package com.voidstar.newspaper.conditionizer.mocks
 
 data class UtcDate(val value: String) : Comparable<UtcDate> {
     init {

@@ -1,7 +1,7 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
-import com.example.newspaper.conditionizer.mocks.Guid
-import com.example.newspaper.conditionizer.mocks.UtcDate
+import com.voidstar.newspaper.conditionizer.mocks.Guid
+import com.voidstar.newspaper.conditionizer.mocks.UtcDate
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith

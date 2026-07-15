@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.mocks
+package com.voidstar.newspaper.conditionizer.mocks
 
 data class Guid(val value: String) : Comparable<Guid> {
     init {

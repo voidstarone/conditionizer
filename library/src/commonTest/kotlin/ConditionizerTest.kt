@@ -1,13 +1,13 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
-import com.example.newspaper.conditionizer.nodes.ASTNode
-import com.example.newspaper.conditionizer.nodes.BooleanNode
-import com.example.newspaper.conditionizer.nodes.ComparisonNode
-import com.example.newspaper.conditionizer.nodes.ComparisonOp
-import com.example.newspaper.conditionizer.nodes.IdentifierNode
-import com.example.newspaper.conditionizer.nodes.LogicalNode
-import com.example.newspaper.conditionizer.nodes.LogicalOp
-import com.example.newspaper.conditionizer.nodes.StringNode
+import com.voidstar.newspaper.conditionizer.nodes.ASTNode
+import com.voidstar.newspaper.conditionizer.nodes.BooleanNode
+import com.voidstar.newspaper.conditionizer.nodes.ComparisonNode
+import com.voidstar.newspaper.conditionizer.nodes.ComparisonOp
+import com.voidstar.newspaper.conditionizer.nodes.IdentifierNode
+import com.voidstar.newspaper.conditionizer.nodes.LogicalNode
+import com.voidstar.newspaper.conditionizer.nodes.LogicalOp
+import com.voidstar.newspaper.conditionizer.nodes.StringNode
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith

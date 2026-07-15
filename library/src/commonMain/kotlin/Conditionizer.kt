@@ -1,6 +1,6 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
-import com.example.newspaper.conditionizer.nodes.ASTNode
+import com.voidstar.newspaper.conditionizer.nodes.ASTNode
 
 object Conditionizer {
     class Condition(

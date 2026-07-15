@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
 // Resolved value of a field path. Variants are named after the underlying value's type,
 // not the role the field plays in any particular domain — a Guid field is a Guid, not an "Id".

@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 data class LogicalNode(val op: LogicalOp, val operands: List<ASTNode>) : ASTNode() {
     override fun toJson(): Any {

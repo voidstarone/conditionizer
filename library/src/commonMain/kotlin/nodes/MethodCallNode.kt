@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 data class MethodCallNode(val method: String, val target: ASTNode, val argument: ASTNode) : ASTNode() {
     override fun toJson(): Any {

@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer
+package com.voidstar.newspaper.conditionizer
 
 enum class TokenType {
     // Logical operators

@@ -1,4 +1,4 @@
-package com.example.newspaper.conditionizer.nodes
+package com.voidstar.newspaper.conditionizer.nodes
 
 sealed class LiteralNode : ASTNode() {
     abstract val rawValue: Any?
